@@ -1,0 +1,19 @@
+# legal-matter-sms-alerts-sms-notify-legaltech-typescript
+
+> Typed Node service for privacy-aware matter intake, signed document, and deadline SMS alerts.
+
+## What this repository proves
+
+User outcome: A typed notification decision layer that keeps sensitive matter details out of SMS copy.
+Use case: legal-matter-alerts
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.sms.send`
+
+Infrai capabilities used: sms.send
+Runnable entry points: see README.md
+Verification sources: `test/matter_alerts.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
